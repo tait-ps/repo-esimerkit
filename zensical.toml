@@ -6,8 +6,8 @@ site_name = "Zensical-esimerkki"
 
 # copyright = "Copyright &copy; 2026 Pinja Sievänen"
 
-# repo_url = "https://github.com/user/repo"
-# repo_name = "user/repo"
+# repo_url = "https://github.com/tait-ps/zensical-esimerkki"
+# repo_name = "tait-ps/zensical-esimerkki"
 # edit_uri = "edit/main/docs/"
 
 nav = [
