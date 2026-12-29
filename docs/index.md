@@ -1,49 +1,67 @@
 ---
-icon: lucide/rocket
+icon: lucide/sparkles
 ---
 
-# Get started
+# Mikä on Zensical?
 
-For full documentation visit [zensical.org](https://zensical.org/docs/).
+Zensical on *Material for MkDocsin* tekijöiden julkaisema **staattinen sivustogeneraattori**. Sen perimmäinen tarkoitus on yksinkertaistaa (projekti)dokumentaation rakentamista ja ylläpitoa. Zensical on suunniteltu avaimet käteen-ratkaisuksi, jonka voi ottaa helposti ja nopeasti käyttöön.
 
-## Commands
+Koko dokumentaatio löydettävissä Zensicalin omilta sivuilta: [zensical.org](https://zensical.org/docs/).
 
-* [`zensical new`][new] - Create a new project
-* [`zensical serve`][serve] - Start local web server
-* [`zensical build`][build] - Build your site
+## Miksi käyttää sitä?
+
+Zensicalin, tai minkä tahansa sen kaltaisen työkalun käyttäminen säästää aikaa ja vaivaa dokumentaation kanssa. Sen sijaan, että joudut erikseen formatoimaan kaiken omin käsin, voit käyttää tehokkaita työkaluja ja niiden sisäänrakennettuja automaatioputkia prosessin virtaviivaistamiseksi.
+
+## Ominaisuuksia
+
+??? info "Klikkaa minua"
+
+    Markdownilla tehty dokumentaatio on helppo tapa esitellä omaa tietotaitoasi ja tekemiä projektejasi. Markdown-työkalut tukevat kuvia, graafeja, taulukoita ja matemaattisia kaavoja - voit siis huoletta selittää esimerkiksi **KNN-algoritmin** toiminnasta myös matemaattisilla funktioilla, kuten vaikka kertomalla euklidisesta etäisyydestä:
+    Wikipediassa mainitaan euklidisen metriikan (tai euklidisen etäisyyden) olevan matematiikassa tavanomainen tapa määritellä etäisyys kahden pisteen välillä. Pisteiden välinen etäisyys on *positiivinen reaaliluku*. [^1]
+    $$
+    \sqrt{\sum_{i=1}^{n}(p_i - q_i)^2}
+    $$
+    *Matemaattinen kuvaus pisteiden P ja Q etäisyyden välillä n-ulotteisessa avaruudessa.*
+
+## Komennot
+
+* [`zensical new`][new] - luo uusi projekti
+* [`zensical serve`][serve] - käynnistä paikallinen web-palvelin
+* [`zensical build`][build] - rakenna sivu
 
   [new]: https://zensical.org/docs/usage/new/
   [serve]: https://zensical.org/docs/usage/preview/
   [build]: https://zensical.org/docs/usage/build/
 
-## Examples
+## Esimerkkejä
 
 ### Admonitions
 
-> Go to [documentation](https://zensical.org/docs/authoring/admonitions/)
+> Lue dokumentaatio täältä: [documentation](https://zensical.org/docs/authoring/admonitions/)
 
-!!! note
+!!! vinkki
 
-    This is a **note** admonition. Use it to provide helpful information.
+    Tämä on **note** -tyyppinen admonition. Sen avulla on helppo korostaa asioita.
 
 !!! warning
 
-    This is a **warning** admonition. Be careful!
+    Tämä on **warning** -tyyppinen admonition. Huomioi tässä laatikossa mainitut asiat!
 
-### Details
+### Yksityiskohdat
 
-> Go to [documentation](https://zensical.org/docs/authoring/admonitions/#collapsible-blocks)
+> Referoi [dokumentaatiota.](https://zensical.org/docs/authoring/admonitions/#collapsible-blocks)
 
-??? info "Click to expand for more info"
+??? info "Laajenna laatikkoa klikkaamalla"
 
-    This content is hidden until you click to expand it.
-    Great for FAQs or long explanations.
+    Tämän laatikon sisältö pysyy piilossa siihen asti, että se klikataan auki.
+    Hyödyllinen pitkiin selostuksiin ja UKK-blokkeihin.
 
-## Code Blocks
+## Koodilohkot
 
-> Go to [documentation](https://zensical.org/docs/authoring/code-blocks/)
+> Kts. [dokumentaatio.](https://zensical.org/docs/authoring/code-blocks/)
 
 ``` python hl_lines="2" title="Code blocks"
+# tämä koodi on Zensicalin oma esimerkki, jätetty havainnollistamaan koodilohkoja dokumentaatiossa
 def greet(name):
     print(f"Hello, {name}!")  # (1)!
 
@@ -55,62 +73,66 @@ greet("Python")
 
     Code annotations allow to attach notes to lines of code.
 
-Code can also be highlighted inline: `#!python print("Hello, Python!")`.
+Koodia voi myös korostaa samalla rivillä muun tekstin ohessa: `#!python print("Hello, Python!")`.
 
-## Content tabs
+## Sisältöikkunat
 
-> Go to [documentation](https://zensical.org/docs/authoring/content-tabs/)
+> Referoi dokumentaatiota täältä: [dokumentaatio.](https://zensical.org/docs/authoring/content-tabs/)
 
 === "Python"
 
     ``` python
+    # Zensicalin oma esimerkki 1
     print("Hello from Python!")
     ```
 
 === "Rust"
 
     ``` rs
+    // Zensicalin oma esimerkki 2
     println!("Hello from Rust!");
     ```
 
-## Diagrams
+## Kaaviot
 
-> Go to [documentation](https://zensical.org/docs/authoring/diagrams/)
+> Kaavioiden [dokumentaatio.](https://zensical.org/docs/authoring/diagrams/)
 
 ``` mermaid
 graph LR
-  A[Start] --> B{Error?};
-  B -->|Yes| C[Hmm...];
+  A[Aloitus] --> B{Virhe?};
+  B -->|Kyllä| C[Hmm...];
   C --> D[Debug];
   D --> B;
-  B ---->|No| E[Yay!];
+  B ---->|Ei| E[Ei ongelmia!];
 ```
 
-## Footnotes
+## Viittaukset (footnotes)
 
-> Go to [documentation](https://zensical.org/docs/authoring/footnotes/)
+> Viittauksien [dokumentaatio.](https://zensical.org/docs/authoring/footnotes/)
 
-Here's a sentence with a footnote.[^1]
+Lause, jossa on käytetty footnote-viittausta.[^2]
 
-Hover it, to see a tooltip.
+Jos siirrät kursorin viittauksen päälle, se näkyy työkaluvihjeenä (tooltip).
+Käytetyt viittaukset näkyvät sivun alareunassa. Samalla nähdään myös kaikki ne kohdat, jolloin ko. lähteeseen on viitattu.
 
-[^1]: This is the footnote.
+[^2]: Tämä on viittaus.
+[^1]: https://fi.wikipedia.org/wiki/Euklidinen_metriikka
 
 
-## Formatting
+## Muotoilu
 
-> Go to [documentation](https://zensical.org/docs/authoring/formatting/)
+> Referoi [dokumentaatiota.](https://zensical.org/docs/authoring/formatting/)
 
-- ==This was marked (highlight)==
-- ^^This was inserted (underline)^^
-- ~~This was deleted (strikethrough)~~
+- ==Tämä teksti on korostettu (highlight)==
+- ^^Tämä teksti on alleviivattu (underline)^^
+- ~~Tämä teksti on yliviivattu (strikethrough)~~
 - H~2~O
 - A^T^A
 - ++ctrl+alt+del++
 
-## Icons, Emojis
+## Ikonit ja emojit
 
-> Go to [documentation](https://zensical.org/docs/authoring/icons-emojis/)
+> Lisätiedot saatavilla [dokumentaatiosta.](https://zensical.org/docs/authoring/icons-emojis/)
 
 * :sparkles: `:sparkles:`
 * :rocket: `:rocket:`
@@ -118,20 +140,16 @@ Hover it, to see a tooltip.
 * :memo: `:memo:`
 * :eyes: `:eyes:`
 
-## Maths
+## Matematiikka
 
-> Go to [documentation](https://zensical.org/docs/authoring/math/)
+> Lisätietoja [dokumentaatiossa.](https://zensical.org/docs/authoring/math/)
 
 $$
 \cos x=\sum_{k=0}^{\infty}\frac{(-1)^k}{(2k)!}x^{2k}
 $$
 
-!!! warning "Needs configuration"
-    Note that MathJax is included via a `script` tag on this page and is not
-    configured in the generated default configuration to avoid including it
-    in a pages that do not need it. See the documentation for details on how
-    to configure it on all your pages if they are more Maths-heavy than these
-    simple starter pages.
+!!! warning "Puuttuva konfiguraatio"
+    Huomioi, että MathJax tuodaan käyttöön `script`-tägillä tälle sivulle. Sitä ei ole konfiguroitu koko sivustolle - jottei sitä turhaan lisätä sivuille, jotka eivät sitä tarvitse. Mikäli tarvitset aritmeettisia operaatioita enemmän ja useammalla sivulla, lue Zensicalin omasta dokumentaatiosta MathJaxin konfiguraatiosta.
 
 <script id="MathJax-script" src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
 <script>
@@ -156,19 +174,19 @@ $$
   })
 </script>
 
-## Task Lists
+## Tehtävälistat
 
-> Go to [documentation](https://zensical.org/docs/authoring/lists/#using-task-lists)
+> Lisätiedot [dokumentaatiossa.](https://zensical.org/docs/authoring/lists/#using-task-lists)
 
-* [x] Install Zensical
-* [x] Configure `zensical.toml`
-* [x] Write amazing documentation
-* [ ] Deploy anywhere
+* [x] Asenna Zensical
+* [x] Konfiguroi `zensical.toml`
+* [x] Kirjoita dokumentaatiota
+* [x] Julkaise mihin tahansa ympäristöön
 
-## Tooltips
+## Työkaluvihjeet (tooltips)
 
-> Go to [documentation](https://zensical.org/docs/authoring/tooltips/)
+> Referoi [dokumentaatiota.](https://zensical.org/docs/authoring/tooltips/)
 
-[Hover me][example]
+[Siirrä hiiren kursori tämän tekstin päälle][example]
 
-  [example]: https://example.com "I'm a tooltip!"
+  [example]: https://example.com "Tämä on työkaluvihje"

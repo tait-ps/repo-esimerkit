@@ -2,63 +2,65 @@
 icon: simple/markdown
 ---
 
-# Markdown in 5min
+# Markdown tiivistetysti
 
-## Headers
+## Otsikot (header)
 
-```
-# H1 Header
-## H2 Header
-### H3 Header
-#### H4 Header
-##### H5 Header
-###### H6 Header
-```
-
-## Text formatting
+H1-otsikko on päätason otsikko; tällä sivulla H1-otsikkona on **Markdown tiivistetysti**. H2-H5 ovat aliotsikoita.
 
 ```
-**bold text**
-*italic text*
-***bold and italic***
-~~strikethrough~~
-`inline code`
+# H1 otsikko
+## H2 otsikko
+### H3 otsikko
+#### H4 otsikko
+##### H5 otsikko
+###### H6 otsikko
 ```
 
-## Links and images
+## Tekstin muotoilu
 
 ```
-[Link text](https://example.com)
-[Link with title](https://example.com "Hover title")
-![Alt text](image.jpg)
-![Image with title](image.jpg "Image title")
+**lihavoitua tekstiä**
+*kursivoitua tekstiä*
+***lihavoitua ja kursivoitua tekstiä***
+~~viivattu teksti~~
+`koodi tekstin joukossa`
 ```
 
-## Lists
+## Linkit ja kuvat
 
 ```
-Unordered:
-
-- Item 1
-- Item 2
-    - Nested item
-
-Ordered:
-
-1. First item
-2. Second item
-3. Third item
+[Linkin teksti](https://example.com)
+[Linkki otsikolla](https://example.com "Leijutusotsikko")
+![Vaihtoehtoinen kuvaus tekstinä, jos kuva ei näy oikein](image.jpg)
+![Kuva otsikolla](image.jpg "Kuvan otsikko")
 ```
 
-## Blockquotes
+## Luettelot
 
 ```
-> This is a blockquote
-> Multiple lines
->> Nested quote
+Järjestämätön luettelo:
+
+- Asia 1
+- Asia 2
+    - Sisennetty asia
+
+Järjestetty luettelo:
+
+1. Ensimmäinen
+2. Toinen
+3. Kolmas
 ```
 
-## Code blocks
+## Lainauslohko (block quote)
+
+```
+> Tämä on lainauslohko
+> Ja se jatkuu useammalle riville
+>> Tämä lainaus on sisennetty
+```
+
+## Koodilohkot
 
 ````
 ```javascript
@@ -68,44 +70,46 @@ function hello() {
 ```
 ````
 
-## Tables
+## Taulukot
 
 ```
-| Header 1 | Header 2 | Header 3 |
+| otsikko 1 | otsikko 2 | otsikko 3 |
 |----------|----------|----------|
-| Row 1    | Data     | Data     |
-| Row 2    | Data     | Data     |
+| Rivi 1    | Data     | Data     |
+| Rivi 2    | Data     | Data     |
 ```
 
-## Horizontal rule
+## Vaakaviiva
+
+Jos haluat jakaa tekstiä vaakaviivalla, voit tehdä sen näillä tavoilla:
 
 ```
 ---
-or
+tai
 ***
-or
+tai
 ___
 ```
 
-## Task lists
+## Tehtävälista
 
 ```
-- [x] Completed task
-- [ ] Incomplete task
-- [ ] Another task
+- [x] Suoritettu tehtävä
+- [ ] Keskeneräinen tehtävä
+- [ ] Kolmas tehtävä
 ```
 
-## Escaping characters
+## Merkkien suojaaminen (karkaavat merkit)
 
 ```
-Use backslash to escape: \* \_ \# \`
+Käytä kenoviivaa suojataksesi merkkejä: \* \_ \# \`
 ```
 
-## Line breaks
+## Rivinvaihto
 
 ```
-End a line with two spaces  
-to create a line break.
+Päätä rivi kahdella (2) välilyönnillä  
+luodaksesi rivinvaihdon.
 
-Or use a blank line for a new paragraph.
+Voit myös jättää tyhjän rivin ennen uutta lausetta.
 ```

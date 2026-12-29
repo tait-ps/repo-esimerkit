@@ -11,8 +11,9 @@ site_name = "Zensical-esimerkki"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
+  { "Etusivu" = "index.md" },
+  { "Zensicalin käyttöönotto" = "ohje.md"},
+  { "Markdown lyhyesti" = "markdown.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
