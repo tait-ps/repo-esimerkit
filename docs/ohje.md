@@ -8,6 +8,7 @@ Tällä sivulla perehdytään työkalun käyttöönottoon, prosessin vaiheisiin 
 
 Tarvittavat asiat käyttöönottoon ovat:
 
+- :simple-python: - Python
 - :simple-git: - Git -versionhallintajärjestelmä
 - :simple-pypi: - pip -paketinhallinta **tai**
     - :simple-uv: - uv -paketinhallinta
@@ -18,6 +19,9 @@ Tarvittavat asiat käyttöönottoon ovat:
 ---
 
 ## Aloitus
+
+??? info "Ympäristömuuttujat"
+    Huomioi, että Pythonin tulee olla asetettuna `PATH` -ympäristömuuttujaan. Ympäristömuuttujaan lisääminen on helpointa asennusvaiheessa - Pythonin installer kysyy, haluatko asentaa Pythonin PATHiin. Valitse kyllä ja siirry asennusprosessissa eteenpäin. Älä kuitenkaan huolestu, jos et ole asettanut Pythonia ympäristömuuttujaan, sillä se voidaan lisätä sinne myös jälkeenpäin. Ympäristömuuttujaan lisäämisestä kerrotaan tarkemmin [tässä julkaisussa.](https://pythonguides.com/add-python-to-path/)
 
 ### Git
 
