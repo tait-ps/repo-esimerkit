@@ -14,10 +14,13 @@ nav = [
   { "Etusivu" = "index.md" },
   { "Zensicalin käyttöönotto" = "ohje.md"},
   { "Markdown lyhyesti" = "markdown.md" },
+  { "Neuroverkko selaimessa" = "neuroverkko.md"},
 ]
 
 # extra_css = ["stylesheets/extra.css"]
-# extra_javascript = ["javascripts/extra.js"]
+extra_javascript = [
+  { path = "javascripts/flower-classifier.js", type = "module" }
+]
 
 [project.theme]
 # variant = "classic"
